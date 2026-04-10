@@ -1,0 +1,43 @@
+.hero{padding:28px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .95fr;gap:24px;align-items:stretch}
+.hero-copy{display:grid;gap:18px;padding:20px}
+.hero-copy h1{font-size:clamp(2.4rem,5vw,4.4rem);max-width:10ch}
+.hero-copy p{max-width:58ch;color:var(--muted);font-size:1.03rem}
+.hero-points{display:grid;gap:12px}
+.hero-points div{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.auth-panels{display:grid;gap:16px}
+.panel{padding:22px}
+.panel form{display:grid;gap:12px;margin-top:14px}
+.topbar{padding:24px}
+.topbar h1{font-size:clamp(1.9rem,4vw,2.8rem);margin-top:6px}
+.account{display:grid;gap:10px;justify-items:end}
+.week-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.day-card{padding:18px;border:1px solid var(--line);border-radius:16px;background:#fbfcff;display:grid;gap:12px}
+.day-card h3{text-transform:capitalize;font-size:1rem}
+.day-card p{min-height:40px}
+.library{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}
+.ingredient-rows,.dish-list,.shopping-list{display:grid;gap:12px}
+.ingredient-item{display:grid;grid-template-columns:1.2fr .8fr auto;gap:10px}
+.dish-card{padding:18px;display:grid;gap:14px}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+.shopping-item{
+  display:flex;justify-content:space-between;gap:16px;align-items:flex-start;
+  padding:14px 0;border-bottom:1px solid var(--line)
+}
+.shopping-item:last-child{border-bottom:0;padding-bottom:0}
+.empty{
+  padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);background:#fcfcff
+}
+.loading{opacity:.7}
+.inline-meta{display:grid;gap:4px}
+@media (max-width:980px){
+  .hero-grid,.library{grid-template-columns:1fr}
+  .account{justify-items:start}
+}
+@media (max-width:900px){
+  .week-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:620px){
+  .week-grid{grid-template-columns:1fr}
+  .ingredient-item{grid-template-columns:1fr}
+}
